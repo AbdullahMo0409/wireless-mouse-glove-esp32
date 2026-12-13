@@ -83,3 +83,4 @@ Movement axes, direction, speed, gesture sensitivity, and neutral-position toler
 
 - [Abdullah Mohamed](https://github.com/AbdullahMo0409)
 - [Aly Ayman](https://github.com/AlyAyman22)
+- [Kareem El Zahaby](https://github.com/zahabyy)
